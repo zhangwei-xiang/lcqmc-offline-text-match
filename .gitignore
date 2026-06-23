@@ -1,0 +1,29 @@
+# Python 缓存文件
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Python虚拟环境
+.venv/
+venv/
+env/
+
+# 数据集文件（体积大不上传）
+*.jsonl
+data/
+
+# NLTK离线数据包
+nltk_data/
+
+# 生成的Excel实验结果、日志
+*.xlsx
+experiment_log.txt
+
+# 系统隐藏文件
+.DS_Store
+Thumbs.db
+
+# PyCharm配置文件夹
+.idea/
+*.iml
